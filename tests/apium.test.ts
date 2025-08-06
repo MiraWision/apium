@@ -1,20 +1,22 @@
-import { Apium, RequestConfig, RequestResponse, RequestError } from '../src/index';
+import { apium, RequestConfig, RequestResponse, RequestError } from '../src/index';
 
 // Mock fetch for testing
 global.fetch = jest.fn();
 
 describe('Apium', () => {
-  let api: Apium;
+  let api: any;
 
   beforeEach(() => {
-    api = new Apium({
+    api = apium.instance({
       baseUrl: 'https://api.example.com'
     });
     jest.clearAllMocks();
   });
 
   test('should create instance with default config', () => {
-    expect(api).toBeInstanceOf(Apium);
+    expect(api).toBeDefined();
+    expect(typeof api.get).toBe('function');
+    expect(typeof api.post).toBe('function');
   });
 
   test('should make GET request successfully', async () => {

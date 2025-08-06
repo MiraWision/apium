@@ -194,8 +194,16 @@ const del = <T extends any>(path: string, data: RequestData = {}, config: Reques
 
 const patch = <T extends any>(path: string, data: RequestData = {}, config: RequestConfig<T> = {}) => defaultInstance.patch(path, data, config);
 
-export { Apium };
-export { createInstance };
-export { defaultInstance as default };
+const apium = {
+  instance: createInstance,
+  request,
+  get,
+  post,
+  put,
+  delete: del,
+  patch
+};
+
+export { apium };
 
 export * from './types';

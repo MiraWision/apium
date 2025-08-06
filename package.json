@@ -18,7 +18,7 @@
     "test:coverage": "jest --coverage",
     "pack": "npm pack",
     "prepublish": "npm run build",
-    "publish": "echo 'Use npm publish --access public directly'"
+    "publish": "npm publish --access public"
   },
   "keywords": [
     "api",

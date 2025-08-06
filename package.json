@@ -1,0 +1,55 @@
+{
+  "name": "@mirawision/apium",
+  "version": "1.0.0",
+  "description": "Advanced API management library for TypeScript with request/response interceptors, caching, retry logic, and comprehensive error handling.",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "npm run build && node index.js",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "pack": "npm pack",
+    "prepublish": "npm run build",
+    "publish": "npm publish --access public"
+  },
+  "keywords": [
+    "api",
+    "http",
+    "request",
+    "response",
+    "interceptor",
+    "caching",
+    "retry",
+    "typescript",
+    "fetch",
+    "axios",
+    "api management",
+    "http client",
+    "rest api",
+    "api client"
+  ],
+  "author": "Yelysei Lukin <yelysei277@gmail.com>",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MiraWision/apium.git"
+  },
+  "bugs": {
+    "url": "https://github.com/MiraWision/apium/issues"
+  },
+  "homepage": "https://mirawision.github.io/apium",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/jest": "29.5.12",
+    "jest": "29.7.0",
+    "ts-jest": "29.1.2",
+    "typescript": "5.3.3"
+  }
+} 

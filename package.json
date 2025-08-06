@@ -18,7 +18,7 @@
     "test:coverage": "jest --coverage",
     "pack": "npm pack",
     "prepublish": "npm run build",
-    "publish": "npm publish --access public"
+    "publish": "echo 'Use npm publish --access public directly'"
   },
   "keywords": [
     "api",
@@ -39,7 +39,7 @@
   "author": "Yelysei Lukin <yelysei277@gmail.com>",
   "repository": {
     "type": "git",
-    "url": "https://github.com/MiraWision/apium.git"
+    "url": "git+https://github.com/MiraWision/apium.git"
   },
   "bugs": {
     "url": "https://github.com/MiraWision/apium/issues"
@@ -52,4 +52,4 @@
     "ts-jest": "29.1.2",
     "typescript": "5.3.3"
   }
-} 
+}

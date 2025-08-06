@@ -1,6 +1,6 @@
 {
   "name": "@mirawision/apium",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Advanced API management library for TypeScript with request/response interceptors, caching, retry logic, and comprehensive error handling.",
   "main": "index.js",
   "types": "index.d.ts",

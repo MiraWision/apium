@@ -31,7 +31,7 @@ yarn add @mirawision/apium
 ### Basic Example
 
 ```typescript
-import { Apium, RequestConfig, Response } from '@mirawision/apium';
+import { apium, RequestConfig, Response } from '@mirawision/apium';
 
 interface User {
   id: number;
@@ -44,7 +44,7 @@ interface CreateUserRequest {
   email: string;
 }
 
-const api = new Apium({
+const api = apium.instance({
   baseURL: 'https://api.example.com',
   timeout: 5000,
   retries: 3
@@ -71,9 +71,9 @@ await api.delete('/users/1');
 ### Request/Response Interceptors
 
 ```typescript
-import { Apium, RequestInterceptor, ResponseInterceptor } from '@mirawision/apium';
+import { apium, RequestInterceptor, ResponseInterceptor } from '@mirawision/apium';
 
-const api = new Apium({
+const api = apium.instance({
   baseURL: 'https://api.example.com'
 });
 
@@ -297,14 +297,14 @@ const userApi = new Apium({
 
 ## API Reference
 
-### Apium Class
+### apium Object
 
-Main API client class for making HTTP requests.
+Main API client object for making HTTP requests.
 
-#### Constructor
+#### Instance Creation
 
 ```typescript
-constructor(config?: ApiumConfig)
+apium.instance(config?: ApiumConfig)
 ```
 
 #### Methods
